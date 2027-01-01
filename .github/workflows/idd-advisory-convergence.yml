@@ -167,7 +167,7 @@ jobs:
       pull-requests: read
       actions: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Trusted default-branch checkout, not the PR head, for any
           # trigger type including workflow_dispatch: the enforcement
@@ -427,7 +427,7 @@ jobs:
       pull-requests: write
       issues: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Trusted default-branch checkout, not the PR head -- see the
           # verdict job's own comment above for the full rationale. This
