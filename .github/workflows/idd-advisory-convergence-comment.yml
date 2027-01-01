@@ -264,7 +264,7 @@ jobs:
           fi
           echo "profile=$PROFILE" >> "$GITHUB_OUTPUT"
           echo "package-spec=$PACKAGE_SPEC" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: steps.profile.outputs.profile != 'instructions-only'
         with:
           node-version: 24.x
